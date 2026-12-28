@@ -1,0 +1,11 @@
+condition,accuracy,macro_f1,weakest_class,weakest_recall
+original,0.6823,0.6473,fear,0.4671
+dark 0.6,0.6548,0.6091,fear,0.3268
+dark 0.3,0.5859,0.5169,fear,0.2412
+bright 1.6,0.5677,0.5177,fear,0.3487
+blur 3,0.6774,0.6514,fear,0.4386
+blur 7,0.5297,0.4474,disgust,0.0976
+noise 25,0.3115,0.2511,disgust,0.0244
+noise 60,0.1984,0.1044,disgust,0.0
+mouth covered,0.28,0.2453,happy,0.0308
+eyes covered,0.5337,0.4159,disgust,0.0488

@@ -1,0 +1,6 @@
+reason,rows removed
+corrupt or no emotion folder,0
+conflicting labels,160
+exact duplicates,1750
+near duplicates of train in validation,2
+near duplicates of train or validation in test,1
